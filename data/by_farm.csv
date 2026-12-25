@@ -17373,3 +17373,80 @@ day,bm_unit,lead_party,mwh,cost_gbp
 2026-12-22,T_VKNGW-3,Viking Energy Wind Farm LLP,189.4,3782
 2026-12-22,T_VKNGW-4,Viking Energy Wind Farm LLP,200.8,4011
 2026-12-22,T_WDRGW-1,Windy Rig Wind Farm Limited,65.5,1879
+2026-12-23,2__PSTAT001,Statkraft Markets Gmbh,161.8,14678
+2026-12-23,2__PSTAT002,Statkraft Markets Gmbh,373.2,30866
+2026-12-23,C__PSTAT011,Statkraft Markets Gmbh,844.0,21446
+2026-12-23,E_BABAW-1,Statkraft Markets Gmbh,439.7,36977
+2026-12-23,E_BETHW-1,SP Renewables (UK) Limited,137.6,12271
+2026-12-23,E_BLARW-1,Erova Energy Limited,512.6,14214
+2026-12-23,E_BTUIW-3,SP Renewables (UK) Limited,803.8,8818
+2026-12-23,E_CMSTW-2,Edgware Energy Limited,620.2,11653
+2026-12-23,E_GRGRW-1,Evolve Energy Supply Limited,434.3,30398
+2026-12-23,E_HRHLW-1,SP Renewables (UK) Limited,55.6,4467
+2026-12-23,T_AKGLW-3,AIK2A Sustainable Energy Ltd,968.5,48328
+2026-12-23,T_BDCHW-1,RWE Generation UK plc,328.0,24020
+2026-12-23,T_BEATO-1,Beatrice Offshore Windfarm Ltd,1345.3,111158
+2026-12-23,T_BEATO-2,Beatrice Offshore Windfarm Ltd,515.0,40058
+2026-12-23,T_BEATO-3,Beatrice Offshore Windfarm Ltd,1709.0,140597
+2026-12-23,T_BEATO-4,Beatrice Offshore Windfarm Ltd,1487.4,120648
+2026-12-23,T_BENBW-1,Benbrack Wind Farm Limited,781.7,8049
+2026-12-23,T_BHLAW-1,SSE Generation Ltd,997.3,86019
+2026-12-23,T_BLLA-2,SP Renewables (UK) Limited,197.8,15894
+2026-12-23,T_BROCW-1,Smartestenergy Limited,437.4,17060
+2026-12-23,T_CRDEW-1,EDF Energy Customers Limited,207.2,11190
+2026-12-23,T_CRDEW-2,EDF Energy Customers Limited,130.9,7069
+2026-12-23,T_CREAW-1,Creag Riabhach Wind Farm Ltd,730.6,45295
+2026-12-23,T_CRGHW-1,Statkraft Markets Gmbh,88.0,6773
+2026-12-23,T_CRMLW-1,EDF Energy Customers Limited,429.7,36523
+2026-12-23,T_CRYRW-4,Erova Energy Limited,631.9,27613
+2026-12-23,T_CUMHW-1,Uniper UK Limited,924.2,13955
+2026-12-23,T_CUMHW-2,CUMBERHEAD WEST WIND FARM LTD,1990.0,24119
+2026-12-23,T_DALQW-1,Statkraft Markets Gmbh,218.0,15478
+2026-12-23,T_DOREW-1,Dorenell Windfarm Limited,1396.7,33536
+2026-12-23,T_DOREW-2,Dorenell Windfarm Limited,1627.7,26544
+2026-12-23,T_DOUGW-1,Erova Energy Limited,354.8,20061
+2026-12-23,T_DRSLW-1,SP Renewables (UK) Limited,242.0,19446
+2026-12-23,T_DWEXW-1,Douglas West Extension Ltd,133.0,10640
+2026-12-23,T_EDINW-1,Vattenfall Wind Power Ltd,111.2,12233
+2026-12-23,T_EWHLW-1,SP Renewables (UK) Limited,67.3,5408
+2026-12-23,T_FALGW-1,Fallago Rig Wind Farm Limited,412.3,34736
+2026-12-23,T_GLNKW-1,EDF Energy Customers Limited,951.0,51427
+2026-12-23,T_GNAPW-1,SP Renewables (UK) Limited,32.1,2584
+2026-12-23,T_GORDW-1,SSE Generation Ltd,703.5,58274
+2026-12-23,T_GORDW-2,SSE Generation Ltd,592.5,10648
+2026-12-23,T_GRIFW-1,Griffin Wind Farm Ltd,219.1,19631
+2026-12-23,T_GRIFW-2,Griffin Wind Farm Ltd,420.1,37641
+2026-12-23,T_HALSW-1,SP Renewables (UK) Limited,634.0,7120
+2026-12-23,T_KENNW-1,Kennoxhead Wind Farm Limited,892.8,28052
+2026-12-23,T_KPMRW-1,KYPE MUIR WIND FARM LIMITED,1328.6,25433
+2026-12-23,T_LIMKW-1,Limekiln Extension Ltd,2306.8,69204
+2026-12-23,T_MIDMW-1,MIDDLE MUIR WIND FARM LIMITED,683.8,11984
+2026-12-23,T_MOWEO-1,Moray Offshore Windfarm East L,6197.0,69523
+2026-12-23,T_MOWEO-2,Moray Offshore Windfarm East L,6132.5,70106
+2026-12-23,T_MOWEO-3,Moray Offshore Windfarm East L,6156.4,69478
+2026-12-23,T_MOWWO-1,Moray Offshore Windfarm (West),3706.8,7615
+2026-12-23,T_MOWWO-2,Moray Offshore Windfarm (West),4248.0,10523
+2026-12-23,T_MOWWO-3,Moray Offshore Windfarm (West),3123.3,7614
+2026-12-23,T_MOWWO-4,Moray Offshore Windfarm (West),6361.4,14535
+2026-12-23,T_NNGAO-1,Neart Na Gaoithe Offshore Wind,3826.1,157602
+2026-12-23,T_NNGAO-2,Neart Na Gaoithe Offshore Wind,3518.4,140534
+2026-12-23,T_NOKYW-1,North Kyle Wind farm Ltd,2057.6,45452
+2026-12-23,T_NOKYW-2,North Kyle Wind farm Ltd,2101.5,46422
+2026-12-23,T_SAKNW-1,Sandy Knowe Wind Farm Ltd,1160.2,46409
+2026-12-23,T_SGRWO-1,Seagreen Wind Energy Limited,6626.8,91185
+2026-12-23,T_SGRWO-2,Seagreen Wind Energy Limited,1822.7,25080
+2026-12-23,T_SGRWO-3,Seagreen Wind Energy Limited,3457.0,47568
+2026-12-23,T_SGRWO-4,Seagreen Wind Energy Limited,3164.4,43542
+2026-12-23,T_SGRWO-5,Seagreen Wind Energy Limited,1780.4,24498
+2026-12-23,T_SGRWO-6,Seagreen Wind Energy Limited,8287.8,114041
+2026-12-23,T_SOKYW-1,South Kyle Wind Farm Limited,2267.7,141730
+2026-12-23,T_STLGW-1,Stronelairg Windfarm Limited,899.0,77591
+2026-12-23,T_STLGW-2,Stronelairg Windfarm Limited,977.1,84337
+2026-12-23,T_STLGW-3,Stronelairg Windfarm Limited,848.3,73217
+2026-12-23,T_STRNW-1,Strathy Wind Farm Limited,532.2,44203
+2026-12-23,T_TWSHW-1,Twentyshilling Limited,601.6,16940
+2026-12-23,T_VKNGW-1,Viking Energy Wind Farm LLP,1400.7,27972
+2026-12-23,T_VKNGW-2,Viking Energy Wind Farm LLP,1888.0,37703
+2026-12-23,T_VKNGW-3,Viking Energy Wind Farm LLP,1487.5,29705
+2026-12-23,T_VKNGW-4,Viking Energy Wind Farm LLP,1730.9,34567
+2026-12-23,T_WDRGW-1,Windy Rig Wind Farm Limited,797.8,22895
